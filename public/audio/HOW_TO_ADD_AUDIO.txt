@@ -1,0 +1,19 @@
+How to add your own Song & Voice Note:
+
+1. Background Song:
+   Save your favorite song as:
+   public/audio/background-song.mp3
+
+2. Personal Voice Note (Room 4 - "Hear Shiva say it"):
+   Record a sweet voice message for Khushi and save it as:
+   public/audio/voice-note.mp3
+
+   (If your voice note is shorter/longer than 45 seconds, you can update `voiceNoteDurationSeconds` in `src/data/giftConfig.js`.)
+
+3. Personal Photos:
+   Replace any image in `public/photos/` or add new ones and update `src/data/giftConfig.js`:
+   - public/photos/couple-intro.jpg
+   - public/photos/memory-cafe.jpg
+   - public/photos/memory-sunset.jpg
+   - public/photos/memory-rain.jpg
+   - public/photos/memory-stars.jpg

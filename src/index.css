@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #faf3eb;
+    color: #3a2426;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Subtle vintage paper grain */
+.paper-texture {
+  background-color: #faf3eb;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(255, 224, 232, 0.45) 0px, transparent 50%),
+    radial-gradient(at 85% 85%, rgba(247, 217, 196, 0.4) 0px, transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(90, 55, 50, 0.014) 0px,
+      rgba(90, 55, 50, 0.014) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.polaroid-shadow {
+  box-shadow:
+    0 10px 25px -5px rgba(58, 36, 38, 0.16),
+    0 4px 10px -4px rgba(58, 36, 38, 0.1);
+}
+
+.card-shadow {
+  box-shadow:
+    0 20px 45px -12px rgba(105, 45, 62, 0.18),
+    0 6px 16px -6px rgba(58, 36, 38, 0.08);
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.6s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 18px rgba(244, 63, 114, 0.45));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 32px rgba(244, 63, 114, 0.78));
+    transform: scale(1.06);
+  }
+}
+
+.animate-heart-glow {
+  animation: pulseGlow 2.2s ease-in-out infinite;
+}
