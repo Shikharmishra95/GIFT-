@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import { Volume2, VolumeX } from 'lucide-react'
 import AmbientBackdrop from './components/AmbientBackdrop'
+import FutureDrawer from './components/FutureDrawer'
 import GiftIntro from './components/GiftIntro'
 import RoseTransition from './components/RoseTransition'
 import StoryScroll from './components/StoryScroll'
@@ -55,6 +56,9 @@ export default function App() {
     <div className="min-h-screen w-full relative flex flex-col overflow-x-hidden">
       {/* Soft Blurred Real Photos & Bokeh Depth Layer */}
       <AmbientBackdrop darkPink={stage === 'calligraphy'} />
+
+      {/* Cute Corner Slide-Out Future Planner */}
+      <FutureDrawer currentStage={stage} onJumpStage={goToStage} />
 
       {/* Global Music Toggle */}
       {stage !== 'gift' && (

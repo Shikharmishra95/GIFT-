@@ -214,4 +214,37 @@ export const giftConfig = {
     quote: '“You somehow make every bad day better.”',
     footerTag: 'made by hand, for one person',
   },
+
+  starterDreams: [
+    {
+      id: 'starter-trip-1',
+      category: 'trips',
+      title: 'First Mountain Trip Together',
+      targetDate: 'Next Winter',
+      author: 'Shiva ♡',
+      color: '#FFF4F7',
+      createdAt: '20 Dec 2026',
+      achieved: false,
+      details: [
+        { label: 'With & Vibe', value: 'Just us two, warm hoodies, bonfire & starry sky' },
+        { label: 'Must Do', value: 'Drink hot chai in the cold & take Polaroids together' },
+      ],
+    },
+    {
+      id: 'starter-marriage-1',
+      category: 'marriage',
+      title: 'Our Dream Shaadi Day',
+      targetDate: 'Forever',
+      author: 'Shiva ♡',
+      color: '#FFF7EE',
+      createdAt: '20 Dec 2026',
+      achieved: false,
+      details: [
+        { label: 'How & Where', value: 'Warm sunset fairy-lights wedding with only our favorite people' },
+        { label: 'Khushi Wears', value: 'Deep crimson lehenga & that priceless smile' },
+        { label: 'Shiva Wears', value: 'Ivory sherwani matching your dupatta' },
+        { label: 'Must Do', value: 'A quiet first-look before pheras & handwritten vows' },
+      ],
+    },
+  ],
 }
