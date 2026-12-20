@@ -1,9 +1,5 @@
 // ============================================================================
-// PERSONALIZED FOR SHIVA & KHUSHI — ALL 6 REAL EDITED PHOTOS INTEGRATED
-// Remaining optional items you can add anytime:
-//   1. `public/audio/background-song.mp3` — your favorite romantic song
-//   2. `public/audio/voice-note.mp3`      — your real recorded voice message
-//   3. Edit any letter/note/promise copy below if you want custom inside jokes
+// PERSONALIZED FOR SHIVA & KHUSHI — ALL REAL PHOTOS & BACKGROUND SONG INTEGRATED
 // ============================================================================
 
 export const giftConfig = {
@@ -22,9 +18,6 @@ export const giftConfig = {
 
   audio: {
     backgroundSongUrl: '/audio/background-song.mp3',
-    voiceNoteUrl: '/audio/voice-note.mp3',
-    voiceNoteDurationSeconds: 45,
-    voiceNoteLabel: 'Hear Shiva say it',
   },
 
   intro: {
